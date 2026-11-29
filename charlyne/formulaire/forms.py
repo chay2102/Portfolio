@@ -13,7 +13,6 @@ class ContactForm(forms.ModelForm):
             'home_address',
             'email',
             'phone_number',
-            'service',
             'message',
         ]
 
@@ -26,6 +25,5 @@ class ContactForm(forms.ModelForm):
             'home_address': forms.TextInput(attrs={'placeholder': 'Home address'}),
             'email': forms.EmailInput(attrs={'placeholder': 'Email'}),
             'phone_number': forms.TextInput(attrs={'placeholder': 'Phone number'}),
-            'service': forms.Select(),
             'message': forms.Textarea(attrs={'rows': 5, 'maxlength': 300}),
         }
