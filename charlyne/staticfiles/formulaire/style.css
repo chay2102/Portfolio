@@ -223,10 +223,6 @@ a {
     gap: 20px;
 }
 
-.project,
-.service {
-    border-top: 4px solid var(--accent);
-}
 
 .book {
     border-left: 4px solid var(--accent);
