@@ -111,6 +111,7 @@ a {
     border-radius: 50%;
     border: 5px solid var(--accent);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    object-position: center top;
 }
 
 .hero-text {
